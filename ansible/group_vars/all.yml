@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/eliz4vet4g4ll-coder/devops-ci-app"
+app_tag: "2958fe84b2f29215d7858e0fa6b45f9ff529e7f1"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
