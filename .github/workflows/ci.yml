@@ -65,9 +65,9 @@ jobs:
     needs: test
     # Образ собирается на arm64-runner: целевая VM devops-vm — Ubuntu 24.04 arm64.
     runs-on: ubuntu-24.04-arm
-    # ИНЦИДЕНТ 1: для push в GHCR права пока недостаточно.
     permissions:
       contents: read
+      packages: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
